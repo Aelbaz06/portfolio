@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
     <canvas class="dots" id="dots" aria-hidden="true"></canvas>
     <header class="hero">
       <p class="eyebrow">Portfolio</p>
-      <h1 aria-label="Astrid Diaz"><span id="type-name" aria-hidden="true"></span><span class="caret" id="caret-name" aria-hidden="true"></span></h1>
+      <h1 aria-label="Astrid Diaz"><span id="type-name" aria-hidden="true"></span><noscript>Astrid Diaz</noscript><span class="caret" id="caret-name" aria-hidden="true"></span></h1>
       <p class="typer" aria-live="off"><span class="sr-only">I'm a designer. I'm a creative. I'm a builder.</span><span id="type-line" aria-hidden="true"></span><span class="caret" id="caret-line" aria-hidden="true"></span></p>
     </header>
 
@@ -147,9 +147,9 @@
 
   </main>
 
+  <script src="intro.js?v=4"></script>
   <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js"></script>
-  <script src="files/pdf-data.js"></script>
-  <script src="script.js"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
