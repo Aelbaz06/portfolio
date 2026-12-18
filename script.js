@@ -6,6 +6,33 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
+// ---------- typing intro: types the name, then cycles through lines, deleting each like a doc ----------
+(function typing() {
+  const name = document.getElementById('type-name'), line = document.getElementById('type-line');
+  const cn = document.getElementById('caret-name'), cl = document.getElementById('caret-line');
+  if (!name || !line) return;
+  const NAME = 'Astrid Diaz';
+  const LINES = ["I'm a designer.", "I'm a creative.", "I'm a builder."];
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const jitter = (ms) => ms + Math.random() * ms * 0.5;      // human-ish rhythm
+  (async () => {
+    cn.classList.add('on');
+    await wait(500);
+    for (const ch of NAME) { name.textContent += ch; await wait(jitter(95)); }
+    await wait(450);
+    cn.classList.remove('on'); cl.classList.add('on');
+    let i = 0;
+    for (;;) {
+      const text = LINES[i % LINES.length];
+      for (const ch of text) { line.textContent += ch; await wait(jitter(65)); }
+      await wait(1500);
+      while (line.textContent.length) { line.textContent = line.textContent.slice(0, -1); await wait(28); }
+      await wait(380);
+      i++;
+    }
+  })();
+})();
+
 // ---------- stippled rings (a nod to reflection.ai), drawn in the page colors ----------
 (function drawDots() {
   const cv = document.getElementById('dots');
