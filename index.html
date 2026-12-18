@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astrid Diaz</title>
+  <meta name="description" content="Astrid Diaz — Visual Arts and Technology major, Marketing minor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="orbs" aria-hidden="true">
+    <span class="orb o1"></span><span class="orb o2"></span>
+    <span class="orb o3"></span><span class="orb o4"></span>
+  </div>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="#top" aria-label="Astrid Diaz, home"><i class="mark"><b></b><b></b></i>Astrid Diaz</a>
+    <div class="nav-links">
+      <a href="#slang">Slang Magazine</a>
+      <a href="#shortgrain">Short Grain</a>
+      <a href="#legos">Legos</a>
+      <a class="btn solid" href="mailto:adiaz10diaz@gmail.com">Say hello</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <canvas class="dots" id="dots" aria-hidden="true"></canvas>
+    <header class="hero reveal">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Astrid Diaz</h1>
+      <p class="tagline">Visual Arts &amp; Technology <span class="dot"></span> Concentration in Design <span class="dot"></span> Minor in Marketing</p>
+      <div class="about" aria-label="About">
+        <div class="chip"><span>Major</span>Visual Arts &amp; Technology</div>
+        <div class="chip"><span>Concentration</span>Design</div>
+        <div class="chip"><span>Minor</span>Marketing</div>
+        <div class="chip"><span>Year</span>Sophomore</div>
+      </div>
+      <div class="links">
+        <a class="btn" href="mailto:adiaz10diaz@gmail.com">adiaz10diaz@gmail.com</a>
+        <a class="btn" href="mailto:adiaz6@stevens.edu">adiaz6@stevens.edu</a>
+        <a class="btn" href="https://www.linkedin.com/in/astrid-diaz-450b64377/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+      </div>
+    </header>
+
+    <div class="ticker" aria-hidden="true"><span>Visual Arts &amp; Technology</span><span>Design</span><span>Marketing</span><span>Adobe InDesign</span><span>Photoshop</span><span>Illustrator</span></div>
+
+    <section class="work" id="slang" aria-labelledby="work-h">
+      <h2 id="work-h" class="reveal">Selected work</h2>
+      <h3 class="reveal">Slang Magazine</h3>
+      <div class="meta reveal">
+        <p class="desc">
+          A mini magazine&mdash;a zine&mdash;of Gen Z slang, made for my Design I class. Each of us picked a phrase,
+          defined it, used it in a sentence, and designed our own page for it. Every page was designed
+          individually, so everyone in the class ended up with a completely different magazine.
+        </p>
+        <div class="tools" aria-label="Tools used">
+          <span class="tools-label">Made with</span>
+          <ul>
+            <li>Adobe InDesign</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stage reveal" id="stage">
+        <div class="float">
+          <div class="book" id="book" aria-live="polite"></div>
+        </div>
+        <p class="loading" id="loading">Binding the book&hellip;</p>
+        <p class="error" id="error" hidden>
+          The book couldn't load its pages (it needs an internet connection for the PDF viewer library). Open the PDFs directly:
+          <a href="files/cover.pdf" target="_blank" rel="noopener">Cover</a> &middot;
+          <a href="files/prototype.pdf" target="_blank" rel="noopener">Prototype</a>
+        </p>
+      </div>
+
+      <div class="controls reveal" id="controls">
+        <button id="prev" aria-label="Previous page" disabled>&larr;</button>
+        <span id="counter">Cover</span>
+        <button id="next" aria-label="Next page">&rarr;</button>
+      </div>
+      <p class="hint reveal">Click the pages, use the arrows, or press &larr; &rarr; to turn them.</p>
+      <p class="pdf-links reveal">
+        <a href="files/cover.pdf" target="_blank" rel="noopener">Open cover PDF &#8599;</a>
+        <a href="files/prototype.pdf" target="_blank" rel="noopener">Open magazine PDF &#8599;</a>
+      </p>
+    </section>
+
+    <section class="work shortgrain" id="shortgrain" aria-labelledby="sg-h">
+      <h2 id="sg-h" class="reveal">Selected work</h2>
+      <h3 class="reveal">Short Grain</h3>
+      <div class="gallery">
+        <figure class="doc reveal">
+          <figcaption>Flyer</figcaption>
+          <div class="doc-frame">
+            <embed data-src="files/ShortGrainflyer.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
+          </div>
+          <a href="files/ShortGrainflyer.pdf" target="_blank" rel="noopener">Open Flyer PDF &#8599;</a>
+        </figure>
+        <figure class="doc reveal">
+          <figcaption>Eats</figcaption>
+          <div class="doc-frame">
+            <embed data-src="files/ShortGrainEats.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
+          </div>
+          <a href="files/ShortGrainEats.pdf" target="_blank" rel="noopener">Open Eats PDF &#8599;</a>
+        </figure>
+        <figure class="doc reveal">
+          <figcaption>Bevs</figcaption>
+          <div class="doc-frame">
+            <embed data-src="files/ShortGrainBevs.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
+          </div>
+          <a href="files/ShortGrainBevs.pdf" target="_blank" rel="noopener">Open Bevs PDF &#8599;</a>
+        </figure>
+      </div>
+    </section>
+
+    <section class="work legos" id="legos" aria-labelledby="lg-h">
+      <h2 id="lg-h" class="reveal">Selected work</h2>
+      <h3 class="reveal">Legos</h3>
+      <div class="lego-grid">
+        <div class="lego-stack">
+          <figure class="piece reveal">
+            <figcaption>Plain Legos</figcaption>
+            <img class="cut" src="files/plain-legos.png" alt="Four plain, unpainted Lego-style figures in a row" loading="lazy">
+          </figure>
+          <figure class="piece reveal">
+            <figcaption>Legos</figcaption>
+            <img class="cut" src="files/legos.png" alt="Four hand-finished Lego-style figures in black, grey and blue" loading="lazy">
+          </figure>
+        </div>
+        <figure class="piece big reveal">
+          <figcaption>Lego Model</figcaption>
+          <img class="cut" src="files/untitled-cutout.png" alt="A hand-finished Lego-style figure with curly hair, a leather jacket and a blue nose" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js"></script>
+  <script src="files/pdf-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
